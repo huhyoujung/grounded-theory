@@ -1,0 +1,9 @@
+{
+  "name": "grounded-theory",
+  "version": "0.1.0",
+  "description": "Grounded-theory style coding of posts, comments, reviews and transcripts with Claude: open codes, groups, categories, counts by period, and testing a codebook on new data.",
+  "author": { "name": "huhyoujung" },
+  "repository": "https://github.com/huhyoujung/grounded-theory",
+  "license": "MIT",
+  "keywords": ["qualitative research", "grounded theory", "coding", "community", "ux research"]
+}

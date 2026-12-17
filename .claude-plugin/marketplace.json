@@ -1,0 +1,14 @@
+{
+  "name": "grounded-theory",
+  "owner": {
+    "name": "huhyoujung"
+  },
+  "plugins": [
+    {
+      "name": "grounded-theory",
+      "source": "./",
+      "description": "Grounded-theory style coding of community text with Claude"
+    }
+  ],
+  "description": "Grounded-theory style coding of community text with Claude Code"
+}

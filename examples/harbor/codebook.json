@@ -1,0 +1,128 @@
+{
+ "groups": [
+  {
+   "id": "g1",
+   "name": "asking about qualifying time entry status and eligibility",
+   "def": "Asks others about the state of the qualifying time approval, ways into the race, or whether the certificate must be re-uploaded.",
+   "category": "C1"
+  },
+  {
+   "id": "g2",
+   "name": "telling entry routes and certificate rules",
+   "def": "Answers entry questions with own experience or facts about qualifying time approval, charity entry, raffle, or the annual certificate upload.",
+   "category": "C1"
+  },
+  {
+   "id": "g3",
+   "name": "acknowledging advice and saying will act on it",
+   "def": "The original poster thanks repliers or says what they will do next after receiving answers.",
+   "category": "C8"
+  },
+  {
+   "id": "g4",
+   "name": "reporting registration experience",
+   "def": "Tells or says how registration went, such as site crashes, queues, getting in, or being sold out.",
+   "category": "C2"
+  },
+  {
+   "id": "g5",
+   "name": "asking advice on a goal or race decision",
+   "def": "Asks whether a time goal is realistic or whether to skip the race because of an injury.",
+   "category": "C3"
+  },
+  {
+   "id": "g6",
+   "name": "asking practical race logistics",
+   "def": "Asks a practical question about race-day gear, bag drop, arrival time, or finding race photos.",
+   "category": "C6"
+  },
+  {
+   "id": "g7",
+   "name": "advising on training, pacing or injury",
+   "def": "Tells others how to train, pace, or handle an injury, or whether to race.",
+   "category": "C3"
+  },
+  {
+   "id": "g8",
+   "name": "telling practical how-to for race logistics",
+   "def": "Tells where to go, what to wear, or how to use or report something for the race.",
+   "category": "C6"
+  },
+  {
+   "id": "g9",
+   "name": "reporting own training or race experience",
+   "def": "Tells of own training session, race result, injury recovery, or photo findings.",
+   "category": "C4"
+  },
+  {
+   "id": "g10",
+   "name": "encouraging or approving others' training and decisions",
+   "def": "Gives short supportive approval of someone's training, plan, or recovery.",
+   "category": "C4"
+  },
+  {
+   "id": "g11",
+   "name": "congratulating on race result",
+   "def": "Congratulates a runner on achieving a race goal.",
+   "category": "C5"
+  },
+  {
+   "id": "g12",
+   "name": "consoling after a bad race",
+   "def": "Comforts a runner who had a disappointing race.",
+   "category": "C5"
+  },
+  {
+   "id": "g13",
+   "name": "complaining about duplicate bibs",
+   "def": "Complains that runners used the same bib number and that organizers should act.",
+   "category": "C7"
+  }
+ ],
+ "categories": [
+  {
+   "id": "C1",
+   "name": "Asking and explaining qualifying time entry rules",
+   "def": "Runners ask about qualifying time approval status, eligibility, other ways into the race, and certificate re-upload. Others answer with their own experience or facts about approval, charity entry, the raffle, and the annual certificate upload."
+  },
+  {
+   "id": "C2",
+   "name": "Reporting how registration went",
+   "def": "Runners tell each other how registration went, including site crashes, queues, getting a place, or finding it sold out."
+  },
+  {
+   "id": "C3",
+   "name": "Advising on goals, training, pacing and injury",
+   "def": "Runners ask whether a time goal is realistic or whether to skip the race with an injury. Others advise on how to train, pace, handle the injury, or decide whether to race."
+  },
+  {
+   "id": "C4",
+   "name": "Sharing and encouraging own training and recovery",
+   "def": "Runners report their own training sessions, race outcomes, injury recovery, or photo findings. Others reply with short approval of their training, plans, or recovery."
+  },
+  {
+   "id": "C5",
+   "name": "Reacting to others' race results",
+   "def": "After race day, runners congratulate those who reached their goal and comfort those who had a disappointing race."
+  },
+  {
+   "id": "C6",
+   "name": "Asking and explaining race-day logistics",
+   "def": "Runners ask practical questions about gear, bag drop, arrival time, or finding race photos. Others tell them where to go, what to wear, and how to use or report things for the race."
+  },
+  {
+   "id": "C7",
+   "name": "Complaining about duplicate bib numbers",
+   "def": "Runners complain that several people raced with the same bib number and say the organizers should act."
+  },
+  {
+   "id": "C8",
+   "name": "Thanking repliers and stating next steps",
+   "def": "The original poster thanks those who answered and says what they will do next after getting advice."
+  }
+ ],
+ "study": {
+  "question": "What do runners entering the same marathon ask and tell each other from registration to race day and after, and how does it change over time?",
+  "context": "Posts from a public running forum about the (fictional) Harbor City Marathon, held 2026-03-08. Entry needs an approved qualifying time."
+ }
+}

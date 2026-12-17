@@ -1,0 +1,38 @@
+{
+ "question": "What do runners entering the same marathon ask and tell each other from registration to race day and after, and how does it change over time?",
+ "context": "Posts from a public running forum about the (fictional) Harbor City Marathon, held 2026-03-08. Entry needs an approved qualifying time.",
+ "language": "English",
+ "corpus": "corpus.jsonl",
+ "periods": [
+  {
+   "name": "1 entry",
+   "from": "2026-01-01",
+   "to": "2026-01-31"
+  },
+  {
+   "name": "2 build-up",
+   "from": "2026-02-01",
+   "to": "2026-03-07"
+  },
+  {
+   "name": "3 race day",
+   "from": "2026-03-08",
+   "to": "2026-03-08"
+  },
+  {
+   "name": "4 after",
+   "from": "2026-03-09",
+   "to": "2026-04-30"
+  }
+ ],
+ "keep_distinct": "qualifying time certificate, raffle, charity entry, bib",
+ "workers": 2,
+ "group_target": [
+  10,
+  40
+ ],
+ "category_target": [
+  5,
+  10
+ ]
+}

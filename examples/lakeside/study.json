@@ -1,0 +1,30 @@
+{
+ "question": "What do runners entering the same marathon ask and tell each other from registration to race day and after, and how does it change over time?",
+ "context": "Posts from a public running forum about the (fictional) Lakeside Marathon, held 2026-10-04. Entry is by lottery in May.",
+ "language": "English",
+ "corpus": "corpus.jsonl",
+ "periods": [
+  {
+   "name": "1 entry",
+   "from": "2026-05-01",
+   "to": "2026-05-31"
+  },
+  {
+   "name": "2 build-up",
+   "from": "2026-06-01",
+   "to": "2026-10-03"
+  },
+  {
+   "name": "3 race day",
+   "from": "2026-10-04",
+   "to": "2026-10-04"
+  },
+  {
+   "name": "4 after",
+   "from": "2026-10-05",
+   "to": "2026-11-30"
+  }
+ ],
+ "keep_distinct": "lottery, race pack, bib",
+ "workers": 2
+}
