@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="516" viewBox="0 0 920 516" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="920" height="516" fill="#ffffff"/>
+<text x="24" y="36" font-size="20" font-weight="600" fill="#191919">What runners talk about, two made-up marathons</text>
+<text x="24" y="60" font-size="13" fill="#666666">Share of coded talk by category. Lakeside was fitted to Harbor's categories; new ones are listed last.</text>
+<rect x="424" y="72" width="12" height="12" rx="2" fill="#257de0"/><text x="442" y="82" font-size="13" fill="#191919">Harbor (coded from scratch)</text>
+<rect x="630" y="72" width="12" height="12" rx="2" fill="#f47230"/><text x="648" y="82" font-size="13" fill="#191919">Lakeside (fitted)</text>
+<line x1="424.0" y1="92" x2="424.0" y2="482" stroke="#e6e6e6" stroke-width="1"/>
+<text x="424.0" y="500" font-size="12" fill="#666666" text-anchor="middle">0%</text>
+<line x1="557.3" y1="92" x2="557.3" y2="482" stroke="#e6e6e6" stroke-width="1"/>
+<text x="557.3" y="500" font-size="12" fill="#666666" text-anchor="middle">10%</text>
+<line x1="690.7" y1="92" x2="690.7" y2="482" stroke="#e6e6e6" stroke-width="1"/>
+<text x="690.7" y="500" font-size="12" fill="#666666" text-anchor="middle">20%</text>
+<line x1="824.0" y1="92" x2="824.0" y2="482" stroke="#e6e6e6" stroke-width="1"/>
+<text x="824.0" y="500" font-size="12" fill="#666666" text-anchor="middle">30%</text>
+<text x="412" y="119.0" font-size="13" fill="#191919" text-anchor="end">asking and advising on entry and qualifying time certificate</text>
+<path d="M424,102 h233.0 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-233.0 z" fill="#257de0"/>
+<text x="667.0" y="112" font-size="11" fill="#666666">18%</text>
+<text x="428" y="126" font-size="11" fill="#666666">not present</text>
+<text x="412" y="157.0" font-size="13" fill="#191919" text-anchor="end">sharing own training and recovery and encouraging others</text>
+<path d="M424,140 h233.0 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-233.0 z" fill="#257de0"/>
+<text x="667.0" y="150" font-size="11" fill="#666666">18%</text>
+<path d="M424,154 h169.9 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-169.9 z" fill="#f47230"/>
+<text x="603.9" y="164" font-size="11" fill="#666666">13%</text>
+<text x="412" y="195.0" font-size="13" fill="#191919" text-anchor="end">reporting how registration went</text>
+<path d="M424,178 h114.5 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-114.5 z" fill="#257de0"/>
+<text x="548.5" y="188" font-size="11" fill="#666666">9%</text>
+<path d="M424,192 h227.9 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-227.9 z" fill="#f47230"/>
+<text x="661.9" y="202" font-size="11" fill="#666666">17%</text>
+<text x="412" y="233.0" font-size="13" fill="#191919" text-anchor="end">asking and telling practical race-day and post-race details</text>
+<path d="M424,216 h203.4 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-203.4 z" fill="#257de0"/>
+<text x="637.4" y="226" font-size="11" fill="#666666">16%</text>
+<path d="M424,230 h111.9 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-111.9 z" fill="#f47230"/>
+<text x="545.9" y="240" font-size="11" fill="#666666">9%</text>
+<text x="412" y="271.0" font-size="13" fill="#191919" text-anchor="end">judging training goals, pacing and injury decisions</text>
+<path d="M424,254 h173.8 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-173.8 z" fill="#257de0"/>
+<text x="607.8" y="264" font-size="11" fill="#666666">13%</text>
+<path d="M424,268 h169.9 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-169.9 z" fill="#f47230"/>
+<text x="603.9" y="278" font-size="11" fill="#666666">13%</text>
+<text x="412" y="309.0" font-size="13" fill="#191919" text-anchor="end">reacting to others' race results</text>
+<path d="M424,292 h144.1 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-144.1 z" fill="#257de0"/>
+<text x="578.1" y="302" font-size="11" fill="#666666">11%</text>
+<path d="M424,306 h111.9 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-111.9 z" fill="#f47230"/>
+<text x="545.9" y="316" font-size="11" fill="#666666">9%</text>
+<text x="412" y="347.0" font-size="13" fill="#191919" text-anchor="end">thanking and small talk off the topic</text>
+<path d="M424,330 h114.5 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-114.5 z" fill="#257de0"/>
+<text x="548.5" y="340" font-size="11" fill="#666666">9%</text>
+<text x="428" y="354" font-size="11" fill="#666666">not present</text>
+<text x="412" y="385.0" font-size="13" fill="#191919" text-anchor="end">raising bib duplication cheating</text>
+<path d="M424,368 h84.9 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-84.9 z" fill="#257de0"/>
+<text x="518.9" y="378" font-size="11" fill="#666666">7%</text>
+<text x="428" y="392" font-size="11" fill="#666666">not present</text>
+<text x="412" y="423.0" font-size="13" fill="#191919" text-anchor="end">complaining about organizer policy and communication (new)</text>
+<text x="428" y="416" font-size="11" fill="#666666">not present</text>
+<path d="M424,420 h343.8 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-343.8 z" fill="#f47230"/>
+<text x="777.8" y="430" font-size="11" fill="#666666">26%</text>
+<text x="412" y="461.0" font-size="13" fill="#191919" text-anchor="end">asking and telling about race cancellation status (new)</text>
+<text x="428" y="454" font-size="11" fill="#666666">not present</text>
+<path d="M424,458 h169.9 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-169.9 z" fill="#f47230"/>
+<text x="603.9" y="468" font-size="11" fill="#666666">13%</text>
+</svg>

@@ -1,6 +1,6 @@
 ---
 name: grounded-theory
-description: Grounded-theory style analysis of community posts, comments, reviews, support chats or interview transcripts with Claude. Open-codes every unit, groups codes by constant comparison, builds categories, counts them by period and speaker, and can test an earlier codebook on new data. Use when the user wants to understand what people say to each other in a body of text, find categories or a core category, compare two communities or events, or check whether a framework from one dataset fits another.
+description: Community insights and user feedback analysis. Grounded-theory style analysis of community posts, comments, reviews, support chats or interview transcripts with Claude. Open-codes every unit, groups codes by constant comparison, builds categories, counts them by period and speaker, and can test an earlier codebook on new data. Use when the user wants to understand what people say to each other in a body of text, find categories or a core category, compare two communities or events, or check whether a framework from one dataset fits another.
 ---
 
 # Grounded theory with Claude
@@ -26,7 +26,14 @@ The model does the coding, grouping and categorizing. **The person decides the c
 
 - `replies` may be empty. `op: true` marks a reply by the original author. `depth: 1` marks a reply to a reply.
 - Interview transcripts: one document per interview, the interviewer's questions as `body`, each answer turn as a reply, or one document per question.
-- Write a short converter for whatever the user has (CSV, HTML export, chat log). Check a few converted lines with the user.
+- `scripts/convert.py` covers common exports. Run it with `--help` for options.
+  - `csv`: one row per document (reviews, survey answers, tickets), or `--thread COL` to make threads with replies
+  - `transcript`: `Speaker: text` files, one interview per document
+- For anything else, write a short converter. Check a few converted lines with the user.
+
+## Demo
+
+If the user wants to see it work first, run `python3 $G demo <empty folder>`. It runs every step on two made-up marathon forums in about a minute and writes two reports. Show the user both `report.md` files.
 
 ## Steps
 

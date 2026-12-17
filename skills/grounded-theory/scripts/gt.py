@@ -11,6 +11,7 @@ Stages (each one resumes where it stopped):
   apply DIR --codebook PATH     fit a new corpus to an existing codebook, collect what does not fit
   report DIR [--compare DIR2]   counts by category, period, speaker and reply pattern
   export DIR                    write codebook.json (names and definitions only, no quotes)
+  demo DIR                      run everything on the two made-up example marathons (about a minute, a few cents)
 
 Every model call is `claude -p` with tools disabled, so it runs on your own Claude Code login.
 Standard library only.
@@ -590,12 +591,30 @@ def cmd_export(a):
     p = os.path.join(s["_dir"], "codebook.json"); jsave(p, cb)
     print(f"Wrote {p} ({len(cb['groups'])} groups, {len(cb['categories'])} categories, no quotes)")
 
+def cmd_demo(a):
+    import shutil
+    root = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
+    ex = os.path.join(root, "examples")
+    if not os.path.isdir(ex): sys.exit(f"examples not found at {ex}")
+    os.makedirs(a.dir, exist_ok=True)
+    for n in ("harbor", "lakeside"):
+        d = os.path.join(a.dir, n); os.makedirs(d, exist_ok=True)
+        for f in ("corpus.jsonl", "study.json"): shutil.copy(os.path.join(ex, n, f), d)
+    h, l = os.path.join(a.dir, "harbor"), os.path.join(a.dir, "lakeside")
+    steps = [["code", h], ["group", h], ["categorize", h], ["report", h], ["export", h],
+             ["code", l], ["apply", l, "--codebook", os.path.join(h, "codebook.json")], ["report", l, "--compare", h]]
+    for st in steps:
+        print(f"\n== gt.py {' '.join(st)}", flush=True)
+        r = subprocess.run([sys.executable, os.path.abspath(__file__)] + st)
+        if r.returncode: sys.exit(r.returncode)
+    print(f"\nDone. Open {os.path.join(h, 'report.md')} and {os.path.join(l, 'report.md')}")
+
 # ---------------------------------------------------------------- main
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name in ["init", "check", "code", "group", "merge", "categorize", "apply", "report", "export"]:
+    for name in ["init", "check", "code", "group", "merge", "categorize", "apply", "report", "export", "demo"]:
         p = sub.add_parser(name); p.add_argument("dir")
         if name in ("code", "group", "merge", "categorize", "apply"):
             p.add_argument("--budget", type=float, default=0, help="stop this run once it has used about this many USD (API-equivalent)")

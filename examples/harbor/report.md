@@ -7,7 +7,7 @@ This file holds counts only. The story, the core category and what it means are 
 ## Corpus
 
 - documents coded: 14, on topic: 14
-- coded units: 45, in categories: 45, off topic: 0, not placed: 0
+- coded units: 46, in categories: 45, off topic: 1, not placed: 0
 
 ## Categories
 
@@ -15,41 +15,42 @@ Share of units in categories; doc share = share of on-topic documents where it a
 
 | category | share | doc share |
 |---|---|---|
-| Sharing and encouraging own training and recovery | 20.0% | 35.7% |
-| Asking and explaining qualifying time entry rules | 17.8% | 21.4% |
-| Asking and explaining race-day logistics | 17.8% | 28.6% |
-| Advising on goals, training, pacing and injury | 13.3% | 14.3% |
-| Reacting to others' race results | 11.1% | 14.3% |
-| Reporting how registration went | 8.9% | 7.1% |
-| Thanking repliers and stating next steps | 6.7% | 21.4% |
-| Complaining about duplicate bib numbers | 4.4% | 7.1% |
+| asking and advising on entry and qualifying time certificate | 17.8% | 21.4% |
+| sharing own training and recovery and encouraging others | 17.8% | 28.6% |
+| asking and telling practical race-day and post-race details | 15.6% | 21.4% |
+| judging training goals, pacing and injury decisions | 13.3% | 14.3% |
+| reacting to others' race results | 11.1% | 14.3% |
+| thanking and small talk off the topic | 8.9% | 28.6% |
+| reporting how registration went | 8.9% | 7.1% |
+| raising bib duplication cheating | 6.7% | 7.1% |
 
 ## By period
 
 ### 1 entry (3 documents, 11 units)
 
-- Asking and explaining qualifying time entry rules: 54.5% (66.7% of documents)
-- Reporting how registration went: 36.4% (33.3% of documents)
-- Thanking repliers and stating next steps: 9.1% (33.3% of documents)
+- asking and advising on entry and qualifying time certificate: 54.5% (66.7% of documents)
+- reporting how registration went: 36.4% (33.3% of documents)
+- thanking and small talk off the topic: 9.1% (33.3% of documents)
 
 ### 2 build-up (5 documents, 16 units)
 
-- Advising on goals, training, pacing and injury: 37.5% (40.0% of documents)
-- Asking and explaining race-day logistics: 31.2% (40.0% of documents)
-- Sharing and encouraging own training and recovery: 18.8% (20.0% of documents)
-- Thanking repliers and stating next steps: 12.5% (40.0% of documents)
+- judging training goals, pacing and injury decisions: 37.5% (40.0% of documents)
+- asking and telling practical race-day and post-race details: 31.2% (40.0% of documents)
+- sharing own training and recovery and encouraging others: 18.8% (20.0% of documents)
+- thanking and small talk off the topic: 12.5% (40.0% of documents)
 
-### 3 race day (2 documents, 7 units)
+### 3 race day (2 documents, 8 units)
 
-- Reacting to others' race results: 71.4% (100.0% of documents)
-- Sharing and encouraging own training and recovery: 28.6% (100.0% of documents)
+- reacting to others' race results: 62.5% (100.0% of documents)
+- sharing own training and recovery and encouraging others: 25.0% (100.0% of documents)
+- thanking and small talk off the topic: 12.5% (50.0% of documents)
 
-### 4 after (4 documents, 11 units)
+### 4 after (4 documents, 10 units)
 
-- Sharing and encouraging own training and recovery: 36.4% (50.0% of documents)
-- Asking and explaining race-day logistics: 27.3% (50.0% of documents)
-- Complaining about duplicate bib numbers: 18.2% (25.0% of documents)
-- Asking and explaining qualifying time entry rules: 18.2% (25.0% of documents)
+- raising bib duplication cheating: 30.0% (25.0% of documents)
+- sharing own training and recovery and encouraging others: 30.0% (25.0% of documents)
+- asking and telling practical race-day and post-race details: 20.0% (25.0% of documents)
+- asking and advising on entry and qualifying time certificate: 20.0% (25.0% of documents)
 
 
 ## Saturation
@@ -69,4 +70,4 @@ New groups per chunk while the list was being built. A falling count means new d
 - Reply patterns are co-occurrence within a document, not verified answers.
 - People who read but do not write are not in the data.
 
-Model cost so far: {'code': 0.04, 'group': 0.03, 'categorize': 0.04}
+Model cost so far: {'code': 0.06, 'group': 0.03, 'categorize': 0.05}

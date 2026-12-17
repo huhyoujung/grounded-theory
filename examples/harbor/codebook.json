@@ -2,123 +2,123 @@
  "groups": [
   {
    "id": "g1",
-   "name": "asking about qualifying time entry status and eligibility",
-   "def": "Asks others about the state of the qualifying time approval, ways into the race, or whether the certificate must be re-uploaded.",
+   "name": "asking about entry route and qualifying time certificate",
+   "def": "Asking others about the status of the qualifying time certificate, ways into the race, or re-uploading the certificate for entry.",
    "category": "C1"
   },
   {
    "id": "g2",
-   "name": "telling entry routes and certificate rules",
-   "def": "Answers entry questions with own experience or facts about qualifying time approval, charity entry, raffle, or the annual certificate upload.",
+   "name": "telling or advising on entry and qualifying time certificate",
+   "def": "Telling own experience or advising others on qualifying time approval, ways into the race without a qualifying time, or the certificate upload window.",
    "category": "C1"
   },
   {
    "id": "g3",
-   "name": "acknowledging advice and saying will act on it",
-   "def": "The original poster thanks repliers or says what they will do next after receiving answers.",
+   "name": "thanking or acknowledging advice",
+   "def": "Thanking others for advice or saying they will follow it or wait.",
    "category": "C8"
   },
   {
    "id": "g4",
-   "name": "reporting registration experience",
-   "def": "Tells or says how registration went, such as site crashes, queues, getting in, or being sold out.",
+   "name": "reporting registration outcome",
+   "def": "Telling how registration went, such as the site crashing, the queue, getting in with a wave, or selling out.",
    "category": "C2"
   },
   {
    "id": "g5",
-   "name": "asking advice on a goal or race decision",
-   "def": "Asks whether a time goal is realistic or whether to skip the race because of an injury.",
+   "name": "asking whether a training goal or injury decision is sound",
+   "def": "Asking others to judge whether a race goal is realistic or whether to skip the race because of injury.",
    "category": "C3"
   },
   {
    "id": "g6",
-   "name": "asking practical race logistics",
-   "def": "Asks a practical question about race-day gear, bag drop, arrival time, or finding race photos.",
-   "category": "C6"
+   "name": "asking for practical race-day or post-race information",
+   "def": "Asking about gear for weather, bag drop and arrival time, or how to search the race photo site by bib.",
+   "category": "C5"
   },
   {
    "id": "g7",
-   "name": "advising on training, pacing or injury",
-   "def": "Tells others how to train, pace, or handle an injury, or whether to race.",
+   "name": "advising on training, pacing and injury",
+   "def": "Giving advice or judgments on training load, pacing plans, resting an injury, or skipping the race.",
    "category": "C3"
   },
   {
    "id": "g8",
-   "name": "telling practical how-to for race logistics",
-   "def": "Tells where to go, what to wear, or how to use or report something for the race.",
-   "category": "C6"
+   "name": "telling practical race-day or post-race information",
+   "def": "Answering with practical details or advice on rain gear, bag drop location and timing, or searching photos by bib.",
+   "category": "C5"
   },
   {
    "id": "g9",
-   "name": "reporting own training or race experience",
-   "def": "Tells of own training session, race result, injury recovery, or photo findings.",
+   "name": "sharing own training or race outcome",
+   "def": "Posting an update on own long run, race finish and result, or injury recovery and changed race plans.",
    "category": "C4"
   },
   {
    "id": "g10",
    "name": "encouraging or approving others' training and decisions",
-   "def": "Gives short supportive approval of someone's training, plan, or recovery.",
+   "def": "Telling others they are on track, to keep going, or approving their decision or recovery.",
    "category": "C4"
   },
   {
    "id": "g11",
-   "name": "congratulating on race result",
-   "def": "Congratulates a runner on achieving a race goal.",
-   "category": "C5"
+   "name": "consoling a runner after a bad race",
+   "def": "Comforting a runner who disappointed themselves in the race and saying they will do better next time.",
+   "category": "C6"
   },
   {
    "id": "g12",
-   "name": "consoling after a bad race",
-   "def": "Comforts a runner who had a disappointing race.",
-   "category": "C5"
+   "name": "congratulating a finisher",
+   "def": "Congratulating a runner on a good race result.",
+   "category": "C6"
   },
   {
    "id": "g13",
-   "name": "complaining about duplicate bibs",
-   "def": "Complains that runners used the same bib number and that organizers should act.",
+   "name": "raising bib duplication cheating",
+   "def": "Complaining about runners using copied bib numbers, or advising to report it to the organizer.",
    "category": "C7"
   }
  ],
  "categories": [
   {
    "id": "C1",
-   "name": "Asking and explaining qualifying time entry rules",
-   "def": "Runners ask about qualifying time approval status, eligibility, other ways into the race, and certificate re-upload. Others answer with their own experience or facts about approval, charity entry, the raffle, and the annual certificate upload."
+   "name": "asking and advising on entry and qualifying time certificate",
+   "def": "Runners ask about the status of their qualifying time certificate, re-uploading it, or ways into the race, and others share their own experience or advise on approval, routes without a qualifying time, and the upload window."
   },
   {
    "id": "C2",
-   "name": "Reporting how registration went",
-   "def": "Runners tell each other how registration went, including site crashes, queues, getting a place, or finding it sold out."
+   "name": "reporting how registration went",
+   "def": "Runners tell each other how registration went, such as the site crashing, waiting in the queue, getting in with a wave, or the race selling out."
   },
   {
    "id": "C3",
-   "name": "Advising on goals, training, pacing and injury",
-   "def": "Runners ask whether a time goal is realistic or whether to skip the race with an injury. Others advise on how to train, pace, handle the injury, or decide whether to race."
+   "name": "judging training goals, pacing and injury decisions",
+   "def": "Runners ask whether a race goal is realistic or whether to skip the race because of injury, and others give advice on training load, pacing plans, resting, or skipping."
   },
   {
    "id": "C4",
-   "name": "Sharing and encouraging own training and recovery",
-   "def": "Runners report their own training sessions, race outcomes, injury recovery, or photo findings. Others reply with short approval of their training, plans, or recovery."
+   "name": "sharing own training and recovery and encouraging others",
+   "def": "Runners post updates on their long runs, race finishes, injury recovery, or changed race plans, and others tell them they are on track or approve their decisions."
   },
   {
    "id": "C5",
-   "name": "Reacting to others' race results",
-   "def": "After race day, runners congratulate those who reached their goal and comfort those who had a disappointing race."
+   "name": "asking and telling practical race-day and post-race details",
+   "def": "Runners ask about rain gear, bag drop and arrival time, or finding race photos by bib number, and others answer with practical details and tips."
   },
   {
    "id": "C6",
-   "name": "Asking and explaining race-day logistics",
-   "def": "Runners ask practical questions about gear, bag drop, arrival time, or finding race photos. Others tell them where to go, what to wear, and how to use or report things for the race."
+   "name": "reacting to others' race results",
+   "def": "Runners congratulate finishers on good results or comfort runners who were disappointed with their race, saying they will do better next time."
   },
   {
    "id": "C7",
-   "name": "Complaining about duplicate bib numbers",
-   "def": "Runners complain that several people raced with the same bib number and say the organizers should act."
+   "name": "raising bib duplication cheating",
+   "def": "Runners complain about others running with copied bib numbers, and others advise reporting it to the organizer."
   },
   {
    "id": "C8",
-   "name": "Thanking repliers and stating next steps",
-   "def": "The original poster thanks those who answered and says what they will do next after getting advice."
+   "name": "thanking and small talk off the topic",
+   "def": "Runners thank others for advice or say they will follow it or wait, without adding anything new about the race."
   }
  ],
  "study": {
