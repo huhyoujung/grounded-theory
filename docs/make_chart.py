@@ -1,7 +1,7 @@
 """Draws docs/example.svg from the two example studies. Run after `gt.py report`."""
 import json, os
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-h = json.load(open(f"{R}/examples/harbor/work/stats.json")); l = json.load(open(f"{R}/examples/lakeside/work/stats.json"))
+h = json.load(open(f"{R}/skills/grounded-theory/examples/harbor/work/stats.json")); l = json.load(open(f"{R}/skills/grounded-theory/examples/lakeside/work/stats.json"))
 hs = {c["id"]: c for c in h["categories"]}; ls = {c["id"]: c for c in l["categories"]}
 rows = [(c["name"], c["share"], ls.get(k, {}).get("share", 0), False) for k, c in hs.items()]
 rows += [(c["name"], 0, c["share"], True) for k, c in ls.items() if k not in hs]

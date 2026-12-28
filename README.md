@@ -59,7 +59,13 @@ In the example (the chart above), 61% of the second marathon's talk fitted the f
 
 ## Install and start
 
-In Claude Code:
+In your terminal (needs Node.js):
+
+```bash
+npx skills add huhyoujung/grounded-theory
+```
+
+Or install it as a plugin, inside Claude Code:
 
 ```
 /plugin marketplace add huhyoujung/grounded-theory
@@ -75,7 +81,7 @@ Then just ask, for example:
 
 Claude will ask for your research question, convert your file, show you a cost estimate, and try a small sample with you before running everything.
 
-Needs Claude Code and Python 3. Nothing else to install.
+Needs Claude Code and Python 3.
 
 ### Your data
 

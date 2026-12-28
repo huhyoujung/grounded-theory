@@ -593,7 +593,7 @@ def cmd_export(a):
 
 def cmd_demo(a):
     import shutil
-    root = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
+    root = os.path.dirname(HERE)
     ex = os.path.join(root, "examples")
     if not os.path.isdir(ex): sys.exit(f"examples not found at {ex}")
     os.makedirs(a.dir, exist_ok=True)

@@ -57,7 +57,13 @@ UX 리서처, PM, 커뮤니티 매니저를 생각하고 만들었어요. 코드
 
 ## 설치하고 시작하기
 
-Claude Code에서 두 줄이면 돼요.
+터미널에서 한 줄이면 돼요. Node.js가 필요해요.
+
+```bash
+npx skills add huhyoujung/grounded-theory
+```
+
+Claude Code 안에서 플러그인으로 설치해도 돼요.
 
 ```
 /plugin marketplace add huhyoujung/grounded-theory
