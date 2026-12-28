@@ -7,8 +7,8 @@
     {
       "name": "grounded-theory",
       "source": "./",
-      "description": "Grounded-theory style coding of community text with Claude"
+      "description": "User feedback analysis and thematic analysis with grounded theory: finds themes, with counts, in app reviews, interviews, survey answers and community posts"
     }
   ],
-  "description": "Grounded-theory style coding of community text with Claude Code"
+  "description": "User feedback analysis and thematic analysis with grounded theory: finds themes, with counts, in app reviews, interviews, survey answers and community posts"
 }

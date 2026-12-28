@@ -1,6 +1,6 @@
 ---
 name: grounded-theory
-description: Community insights and user feedback analysis. Grounded-theory style analysis of community posts, comments, reviews, support chats or interview transcripts with Claude. Open-codes every unit, groups codes by constant comparison, builds categories, counts them by period and speaker, and can test an earlier codebook on new data. Use when the user wants to understand what people say to each other in a body of text, find categories or a core category, compare two communities or events, or check whether a framework from one dataset fits another.
+description: User feedback analysis, community insights, thematic analysis and qualitative coding with grounded theory. Finds themes, with counts, in app reviews, customer interviews, open-ended survey answers, support chats, community posts and comments. Open-codes every unit, groups codes by constant comparison, builds categories, counts them by period and speaker, and can test an earlier codebook on new data. Use when the user wants to know what customers or community members talk about or complain about, analyse interview transcripts, find categories or a core category, compare two communities or events, or check whether a framework from one dataset fits another. Also for Korean requests such as 근거이론, 질적 분석, 인터뷰 분석, 앱 리뷰 분석, 고객 의견과 설문 주관식 응답 분석, 커뮤니티 글 분석.
 ---
 
 # Grounded theory with Claude

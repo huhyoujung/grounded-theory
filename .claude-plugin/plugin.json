@@ -1,7 +1,7 @@
 {
   "name": "grounded-theory",
-  "version": "0.1.0",
-  "description": "Community insights and user feedback analysis: grounded-theory style coding of posts, comments, reviews and interview transcripts with Claude. Themes with numbers, change over time, and testing a framework on new data.",
+  "version": "0.1.1",
+  "description": "User feedback analysis and thematic analysis with grounded theory: finds themes, with counts, in app reviews, interviews, survey answers and community posts. Shows change over time and tests a framework on new data.",
   "author": {
     "name": "huhyoujung"
   },
@@ -15,6 +15,13 @@
     "qualitative research",
     "grounded theory",
     "thematic analysis",
-    "ux research"
+    "ux research",
+    "survey analysis",
+    "voice of customer",
+    "qualitative coding",
+    "근거이론",
+    "질적 분석",
+    "리뷰 분석",
+    "인터뷰 분석"
   ]
 }
