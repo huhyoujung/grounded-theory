@@ -1,6 +1,6 @@
 ---
 name: grounded-theory
-description: User feedback analysis, community insights, thematic analysis and qualitative coding with grounded theory. Finds themes, with counts, in app reviews, customer interviews, open-ended survey answers, support chats, community posts and comments. Open-codes every unit, groups codes by constant comparison, builds categories, counts them by period and speaker, and can test an earlier codebook on new data. Use when the user wants to know what customers or community members talk about or complain about, analyse interview transcripts, find categories or a core category, compare two communities or events, or check whether a framework from one dataset fits another. Also for Korean requests such as 근거이론, 질적 분석, 인터뷰 분석, 앱 리뷰 분석, 고객 의견과 설문 주관식 응답 분석, 커뮤니티 글 분석.
+description: User feedback analysis: organize and make sense of many customer interviews, app reviews, open-ended survey answers, support chats or community posts. Finds the common themes and how often each comes up, using grounded theory (thematic analysis, qualitative coding). Use when the user has several texts from people and says things like "organize these interviews", "summarize the feedback", "what do people have in common", "what do customers complain about", or wants categories, a core category, a comparison of two communities, or a test of an earlier framework on new data. The user does not need to mention grounded theory. Also for Korean requests such as 인터뷰 정리해줘, 인터뷰 여러 건 정리, 공통된 의견 뽑아줘, 리뷰 정리, 설문 주관식 답변 정리, 고객 의견 분석, 커뮤니티 글 분석, 인터뷰 분석, 앱 리뷰 분석, 근거이론, 질적 분석. Not for a short summary of a single interview, meeting notes or an article.
 ---
 
 # Grounded theory with Claude
@@ -8,6 +8,13 @@ description: User feedback analysis, community insights, thematic analysis and q
 This skill runs `scripts/gt.py` (Python standard library only). Every model call is `claude -p` with tools turned off, so it runs on the user's own Claude Code login and costs what their plan costs.
 
 The model does the coding, grouping and categorizing. **The person decides the core category and what the findings mean.** Do not skip the checkpoints below.
+
+## Quick summary or full analysis
+
+If the user asked in everyday words ("organize these interviews", "인터뷰 정리해줘") and did not ask for themes with counts, ask one question before anything else: do they want a quick summary, or themes and how often each comes up across all the texts? Say that the second reads every passage, so it takes longer and uses more of their plan. Use their words, not "grounded theory" or "coding".
+
+- **Quick summary**: write it directly, without this skill's scripts, and stop here.
+- **Themes with counts**: continue below.
 
 ## Before starting
 
